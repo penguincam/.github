@@ -15,8 +15,8 @@ You need these on your machine:
 | A signing key on your GitHub account | Every commit is signed. See "Set up commit signing". |
 | `user.name` and `user.email` set in git | Every commit is signed off with them. See "Sign off every commit". |
 
-Some repositories are private. The owner grants read access to each person
-who works on one. Read access lets you fork it.
+Most repositories are public, and anyone can fork them. A private repository
+needs read access from the owner before you can fork it.
 
 ## Fork first
 
@@ -92,13 +92,48 @@ A GPG key also works. Upload it under GPG keys and set `gpg.format` to
 
 ## Sign off every commit
 
-Every commit carries a `Signed-off-by:` line with your name and address.
-The sign-off certifies the
-[Developer Certificate of Origin](https://developercertificate.org/): you
-wrote the change, or you have the right to submit it under the license the
-repository names. You also state that the contribution is public, or shared
-with the people who hold access to the repository. A record of it and of
-your sign-off is kept.
+Sign-off is the rule. Every commit carries a `Signed-off-by:` line with
+your name and address. A pull request with a commit that lacks one is not
+merged. The sign-off certifies the Developer Certificate of Origin, version
+1.1, from <https://developercertificate.org/>. Its text, unmodified:
+
+    Developer Certificate of Origin
+    Version 1.1
+
+    Copyright (C) 2004, 2006 The Linux Foundation and its contributors.
+
+    Everyone is permitted to copy and distribute verbatim copies of this
+    license document, but changing it is not allowed.
+
+
+    Developer's Certificate of Origin 1.1
+
+    By making a contribution to this project, I certify that:
+
+    (a) The contribution was created in whole or in part by me and I
+        have the right to submit it under the open source license
+        indicated in the file; or
+
+    (b) The contribution is based upon previous work that, to the best
+        of my knowledge, is covered under an appropriate open source
+        license and I have the right under that license to submit that
+        work with modifications, whether created in whole or in part
+        by me, under the same open source license (unless I am
+        permitted to submit under a different license), as indicated
+        in the file; or
+
+    (c) The contribution was provided directly to me by some other
+        person who certified (a), (b) or (c) and I have not modified
+        it.
+
+    (d) I understand and agree that this project and the contribution
+        are public and that a record of the contribution (including all
+        personal information I submit with it, including my sign-off) is
+        maintained indefinitely and may be redistributed consistent with
+        this project or the open source license(s) involved.
+
+The license the repository names in its README and license files is the
+license your contribution is under.
 
 One command signs the commit and signs it off:
 

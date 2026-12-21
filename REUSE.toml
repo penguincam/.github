@@ -1,0 +1,17 @@
+version = 1
+SPDX-PackageName = "penguincam/.github"
+SPDX-PackageDownloadLocation = "https://github.com/penguincam/.github"
+
+# Prose: the guides, the policy, the profile and the templates.
+[[annotations]]
+path = ["**.md"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Jess Sullivan and the PenguinCam contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
+
+# Code: the git hooks, the scripts and the recipes.
+[[annotations]]
+path = ["githooks/**", "scripts/**", "justfile"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Jess Sullivan and the PenguinCam contributors"
+SPDX-License-Identifier = "MIT"
